@@ -1,0 +1,17 @@
+# Ambientes virtuais
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos de ambiente
+.env
+
+# Logs temporários
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
