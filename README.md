@@ -1,7 +1,9 @@
 # Exclusão Mútua Distribuída com Apache ZooKeeper
 
 **Disciplina:** Sistemas Distribuídos (2026/2)
+
 **Aluno(a):** Nicholas Kenzo Costa Okigami - 202201659
+
 **Professor(a):** Karlla Bianca
 
 ## 1. Descrição
